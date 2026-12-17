@@ -1,7 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
+
 package hola.mundo.ronaldo;
 
 /**
@@ -34,6 +31,21 @@ public class HolaMundoRonaldo {
         
         m1.imprimirNombre();
         m1.imprimir();
+                // Segundo estudiante usando el constructor de 3 parámetros
+        Estudiante e2 = new Estudiante("Ronaldo", "Ramos", 11111);
+        e2.imprimir();
+
+        // Tercer estudiante usando el constructor de 2 parámetros
+        Estudiante e3 = new Estudiante("Steven", "Zambrano");
+        e3.imprimir();
+
+        // Segundo maestro
+        Maestro m2 = new Maestro();
+        m2.nombre = "Alicia";
+        m2.telefono = "99999999";
+        m2.imprimirNombre();
+        m2.imprimir();
+
         
     }
     
