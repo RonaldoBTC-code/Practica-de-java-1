@@ -1,1 +1,3 @@
-Este es mi primer proyecto de JAVA
+-----------------------------------
+Este es mi primer proyecto de JAVA 😊👌
+------------------------------------
