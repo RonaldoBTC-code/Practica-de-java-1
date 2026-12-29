@@ -4,5 +4,10 @@ public class Main {
         Producto b = new Producto("Paraguas con ventilador", 34.90, 5);
         a.mostrarInformacion();
         b.mostrarInformacion();
+        try {
+            a.setStock(-3);
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage() + ". Se conservan " + a.getStock() + " unidades.");
+        }
     }
 }
