@@ -1,17 +1,47 @@
 package prueba;
+
 import modelo.CuentaAhorro;
 import modelo.Producto;
 
 public class Main {
     public static void main(String[] args) {
-        CuentaAhorro c = new CuentaAhorro();
-        System.out.println("Depositar 100: " + c.depositar(100) + " | Saldo " + c.getSaldo());
-        System.out.println("Depositar -20: " + c.depositar(-20) + " | Saldo " + c.getSaldo());
-        System.out.println("Retirar 30: " + c.retirar(30) + " | Saldo " + c.getSaldo());
-        System.out.println("Retirar 500: " + c.retirar(500) + " | Saldo " + c.getSaldo());
-        Producto p = new Producto("Sombrero", 24.90, 8);
-        try { p.setPrecio(-1); } catch (IllegalArgumentException e) { System.out.println(e.getMessage()); }
-        try { p.setStock(-1); } catch (IllegalArgumentException e) { System.out.println(e.getMessage()); }
-        try { new Producto(" ", 1, 1); } catch (IllegalArgumentException e) { System.out.println(e.getMessage()); }
+        // Creo la cuenta con saldo cero
+        CuentaAhorro cuenta = new CuentaAhorro();
+        boolean resultado;
+
+        // Depósitos
+        resultado = cuenta.depositar(100);
+        System.out.println("Depositar 100: " + resultado + " | Saldo " + cuenta.getSaldo());
+
+        resultado = cuenta.depositar(-20);
+        System.out.println("Depositar -20: " + resultado + " | Saldo " + cuenta.getSaldo());
+
+        // Retiros
+        resultado = cuenta.retirar(30);
+        System.out.println("Retirar 30: " + resultado + " | Saldo " + cuenta.getSaldo());
+
+        resultado = cuenta.retirar(500);
+        System.out.println("Retirar 500: " + resultado + " | Saldo " + cuenta.getSaldo());
+
+        // Pruebo cada error por separado para que el programa pueda continuar
+        Producto sombrero = new Producto("Sombrero", 24.90, 8);
+        try {
+            sombrero.setPrecio(-1);
+        } catch (IllegalArgumentException error) {
+            System.out.println(error.getMessage());
+        }
+
+        try {
+            sombrero.setStock(-1);
+        } catch (IllegalArgumentException error) {
+            System.out.println(error.getMessage());
+        }
+
+        try {
+            Producto otro = new Producto(" ", 1, 1);
+            System.out.println(otro.getNombre());
+        } catch (IllegalArgumentException error) {
+            System.out.println(error.getMessage());
+        }
     }
 }
