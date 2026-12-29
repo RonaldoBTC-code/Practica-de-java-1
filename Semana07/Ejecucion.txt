@@ -1,0 +1,29 @@
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Total: 0
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Nombre:
+Edad:
+La edad debe ser positiva.
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Nombre:
+Edad:
+Matrícula:
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Nombre:
+Edad:
+Matrícula:
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Nombre:
+Edad:
+Área:
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Nombre:
+Edad:
+Área:
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
+Ana, 20 años | Estudiante | E01
+Luis, 21 años | Estudiante | E02
+María, 37 años | Docente | Redes
+Pedro, 45 años | Docente | Inglés
+Total: 4
+1. Registrar estudiante   2. Registrar docente   3. Mostrar todos   0. Salir
