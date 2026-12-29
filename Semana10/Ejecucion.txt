@@ -1,1 +1,7 @@
-1
+Depositar 100: true | Saldo 100.0
+Depositar -20: false | Saldo 100.0
+Retirar 30: true | Saldo 70.0
+Retirar 500: false | Saldo 70.0
+Precio inválido
+Stock inválido
+Nombre vacío
