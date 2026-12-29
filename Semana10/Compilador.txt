@@ -1,0 +1,17 @@
+publico
+Compila sin errores.
+protegido
+prueba\PruebaAcceso.java:7: error: protegido has protected access in Acceso
+        System.out.println(a.protegido);
+                            ^
+1 error
+paquete
+prueba\PruebaAcceso.java:7: error: paquete is not public in Acceso; cannot be accessed from outside package
+        System.out.println(a.paquete);
+                            ^
+1 error
+privado
+prueba\PruebaAcceso.java:7: error: privado has private access in Acceso
+        System.out.println(a.privado);
+                            ^
+1 error
